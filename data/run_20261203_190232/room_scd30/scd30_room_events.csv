@@ -520,3 +520,31 @@ timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-03T21:51:26.033-06:00,1796356286.033,9899.833,WARN,reinit,sensor not initialised
 2026-12-03T21:51:27.056-06:00,1796356287.057,9900.856,ERROR,init_failed,attempt 169: [Errno 6] No such device or address
 2026-12-03T21:51:27.069-06:00,1796356287.069,9900.868,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:52:27.073-06:00,1796356347.073,9960.872,WARN,reinit,sensor not initialised
+2026-12-03T21:52:27.912-06:00,1796356347.913,9961.712,ERROR,init_failed,attempt 170: [Errno 6] No such device or address
+2026-12-03T21:52:27.922-06:00,1796356347.922,9961.721,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:53:27.925-06:00,1796356407.926,10021.725,WARN,reinit,sensor not initialised
+2026-12-03T21:53:28.764-06:00,1796356408.765,10022.564,ERROR,init_failed,attempt 171: [Errno 6] No such device or address
+2026-12-03T21:53:28.773-06:00,1796356408.774,10022.573,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:54:28.778-06:00,1796356468.779,10082.578,WARN,reinit,sensor not initialised
+2026-12-03T21:54:29.616-06:00,1796356469.617,10083.416,ERROR,init_failed,attempt 172: [Errno 6] No such device or address
+2026-12-03T21:54:29.626-06:00,1796356469.626,10083.425,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:55:29.631-06:00,1796356529.632,10143.431,WARN,reinit,sensor not initialised
+2026-12-03T21:55:30.668-06:00,1796356530.669,10144.468,ERROR,init_failed,attempt 173: [Errno 6] No such device or address
+2026-12-03T21:55:30.745-06:00,1796356530.746,10144.545,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:56:30.818-06:00,1796356590.819,10204.618,WARN,reinit,sensor not initialised
+2026-12-03T21:56:31.736-06:00,1796356591.737,10205.536,ERROR,init_failed,attempt 174: [Errno 6] No such device or address
+2026-12-03T21:56:31.746-06:00,1796356591.746,10205.545,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:57:31.749-06:00,1796356651.750,10265.549,WARN,reinit,sensor not initialised
+2026-12-03T21:57:32.588-06:00,1796356652.589,10266.388,ERROR,init_failed,attempt 175: [Errno 6] No such device or address
+2026-12-03T21:57:32.597-06:00,1796356652.598,10266.397,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:58:32.602-06:00,1796356712.603,10326.402,WARN,reinit,sensor not initialised
+2026-12-03T21:58:33.440-06:00,1796356713.441,10327.240,ERROR,init_failed,attempt 176: [Errno 6] No such device or address
+2026-12-03T21:58:33.449-06:00,1796356713.450,10327.249,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T21:59:33.453-06:00,1796356773.453,10387.252,INFO,status,samples=0 errors=0 reinits=175 recoveries=0
+2026-12-03T21:59:33.462-06:00,1796356773.462,10387.261,WARN,reinit,sensor not initialised
+2026-12-03T21:59:34.296-06:00,1796356774.297,10388.096,ERROR,init_failed,attempt 177: [Errno 6] No such device or address
+2026-12-03T21:59:34.306-06:00,1796356774.307,10388.106,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-03T22:00:34.312-06:00,1796356834.313,10448.112,WARN,reinit,sensor not initialised
+2026-12-03T22:00:35.152-06:00,1796356835.153,10448.952,ERROR,init_failed,attempt 178: [Errno 6] No such device or address
+2026-12-03T22:00:35.162-06:00,1796356835.163,10448.962,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
