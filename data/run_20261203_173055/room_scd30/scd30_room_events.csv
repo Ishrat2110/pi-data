@@ -1,0 +1,5 @@
+timestamp_iso,unix_s,monotonic_s,level,event,detail
+2026-12-03T17:31:17.431-06:00,1796340677.431,28.683,INFO,start,iface=i2c bus=3 interval_s=2 pid=1805
+2026-12-03T17:31:19.514-06:00,1796340679.514,30.766,INFO,sensor_config,i2c-3 fw=3.66 asc=0 interval_s=2 altitude_m=360 temp_offset_c=0.00 pressure_comp=0
+2026-12-03T17:31:21.889-06:00,1796340681.889,33.141,INFO,data_file,/home/ishrat/data/run_20261203_173055/room_scd30/scd30_room.csv
+2026-12-03T18:49:00.584-06:00,1796345340.584,4.868,INFO,start,iface=i2c bus=3 interval_s=2 pid=700

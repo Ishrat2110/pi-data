@@ -1,0 +1,16 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-03T17:23:34.323-06:00,1796340214.323,37.507,INFO,main,"start host=amiraspi run_dir=/home/ishrat/data/run_20261203_172334 ntp_synced=yes args={'outdir': '/home/ishrat/data', 'ngm_port': '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00', 'scd_interval': 2, 'duration': 0, 'no_scd': False, 'no_ngm': False, 'no_bus_recovery': False}"
+2026-12-03T17:23:34.334-06:00,1796340214.335,37.518,INFO,scd30,bus recovery available (sudo rule ok)
+2026-12-03T17:23:34.354-06:00,1796340214.355,37.538,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:23:34.398-06:00,1796340214.398,37.582,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
+2026-12-03T17:23:34.631-06:00,1796340214.631,37.815,INFO,scd30,first sample after start discarded (stale buffer)
+2026-12-03T17:23:39.358-06:00,1796340219.359,42.542,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:23:44.368-06:00,1796340224.368,47.552,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:23:49.371-06:00,1796340229.372,52.555,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:23:54.382-06:00,1796340234.382,57.566,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:23:59.391-06:00,1796340239.392,62.575,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:24:04.401-06:00,1796340244.402,67.585,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:24:09.413-06:00,1796340249.413,72.597,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:24:14.422-06:00,1796340254.423,77.606,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-03T17:24:19.436-06:00,1796340259.437,82.620,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
+2026-12-03T17:24:19.939-06:00,1796340259.939,83.122,INFO,ngm1,unparsed line kept: 'ERR'
