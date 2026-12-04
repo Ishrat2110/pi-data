@@ -1,0 +1,2 @@
+timestamp_iso,unix_s,monotonic_s,seq,co2_ppm,temp_c,rh_pct,qc_flag
+2026-12-04T13:52:54.743-06:00,1796413974.743,16.633,1,113.22,30.10,32.05,ok
