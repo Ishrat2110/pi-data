@@ -1,0 +1,3 @@
+timestamp,minute_start,minute_end,inside_n,inside_co2_ppm_mean,inside_co2_ppm_sd,inside_temp_c_mean,inside_temp_c_sd,inside_rh_pct_mean,inside_rh_pct_sd,ngm1_n,ngm1_adc_code_mean,ngm1_adc_code_sd,ngm1_uo_mv_mean,ngm1_uo_mv_sd,ngm1_module_temp_c_mean,ngm1_module_temp_c_sd,clock_corrected_n
+2026-12-05T14:48:00-06:00,2026-12-05T14:47:00-06:00,2026-12-05T14:48:00-06:00,17,880.335,3.756,28.411,0.053,31.675,0.107,2,-674.000,0.000,-20.600,0.000,38.500,0.707,0
+2026-12-05T14:49:00-06:00,2026-12-05T14:48:00-06:00,2026-12-05T14:49:00-06:00,7,872.994,2.019,28.519,0.025,31.450,0.039,1,-678.000,,-20.700,,39.000,,0
