@@ -1,3 +1,5 @@
 timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-04T14:21:12.949-06:00,1796415672.949,15.251,INFO,sensor_config,i2c-3 fw=3.66 asc=0 interval_s=2 altitude_m=360 temp_offset_c=0.00 pressure_comp=0
 2026-12-04T14:21:15.547-06:00,1796415675.547,17.849,INFO,data_file,/home/ishrat/data/run_20261204_142110/room_scd30/scd30_room.csv
+2026-12-05T14:23:04.810-06:00,1796502184.810,376.661,INFO,stop,samples=166 errors=0 reinits=0 recoveries=0
+2026-12-05T14:23:54.280-06:00,1796502234.280,36.170,INFO,start,iface=i2c bus=3 interval_s=2 pid=1665
