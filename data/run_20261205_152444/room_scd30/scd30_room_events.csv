@@ -1,0 +1,30 @@
+timestamp_iso,unix_s,monotonic_s,level,event,detail
+2026-12-05T15:24:45.910-06:00,1796505885.911,39.228,ERROR,init_failed,attempt 1: [Errno 110] Connection timed out
+2026-12-05T15:24:45.922-06:00,1796505885.922,39.240,WARN,reinit,sensor not initialised
+2026-12-05T15:24:47.958-06:00,1796505887.959,41.276,ERROR,init_failed,attempt 2: [Errno 110] Connection timed out
+2026-12-05T15:24:47.969-06:00,1796505887.970,41.287,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:24:47.973-06:00,1796505887.973,41.291,INFO,stop,samples=0 errors=0 reinits=1 recoveries=0
+2026-12-05T15:24:48.048-06:00,1796505888.048,41.366,INFO,start,iface=i2c bus=3 interval_s=2 pid=1699
+2026-12-05T15:24:49.078-06:00,1796505889.079,42.396,ERROR,init_failed,attempt 1: [Errno 110] Connection timed out
+2026-12-05T15:24:49.087-06:00,1796505889.088,42.405,WARN,reinit,sensor not initialised
+2026-12-05T15:24:50.102-06:00,1796505890.103,43.420,ERROR,init_failed,attempt 2: [Errno 110] Connection timed out
+2026-12-05T15:24:50.111-06:00,1796505890.112,43.429,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:25:00.115-06:00,1796505900.115,53.433,WARN,reinit,sensor not initialised
+2026-12-05T15:25:01.142-06:00,1796505901.143,54.460,ERROR,init_failed,attempt 3: [Errno 110] Connection timed out
+2026-12-05T15:25:01.152-06:00,1796505901.152,54.470,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:25:16.156-06:00,1796505916.156,69.473,WARN,reinit,sensor not initialised
+2026-12-05T15:25:17.174-06:00,1796505917.175,70.492,ERROR,init_failed,attempt 4: [Errno 110] Connection timed out
+2026-12-05T15:25:17.184-06:00,1796505917.184,70.502,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:25:37.187-06:00,1796505937.188,90.505,WARN,reinit,sensor not initialised
+2026-12-05T15:25:38.198-06:00,1796505938.199,91.516,ERROR,init_failed,attempt 5: [Errno 110] Connection timed out
+2026-12-05T15:25:38.205-06:00,1796505938.205,91.523,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:26:03.210-06:00,1796505963.210,116.528,WARN,reinit,sensor not initialised
+2026-12-05T15:26:04.246-06:00,1796505964.247,117.564,ERROR,init_failed,attempt 6: [Errno 110] Connection timed out
+2026-12-05T15:26:04.255-06:00,1796505964.256,117.573,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:26:34.261-06:00,1796505994.262,147.579,WARN,reinit,sensor not initialised
+2026-12-05T15:26:35.286-06:00,1796505995.287,148.604,ERROR,init_failed,attempt 7: [Errno 110] Connection timed out
+2026-12-05T15:26:35.295-06:00,1796505995.296,148.613,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:27:10.299-06:00,1796506030.300,183.617,WARN,reinit,sensor not initialised
+2026-12-05T15:27:11.318-06:00,1796506031.319,184.636,ERROR,init_failed,attempt 8: [Errno 110] Connection timed out
+2026-12-05T15:27:11.328-06:00,1796506031.329,184.646,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:27:24.937-06:00,1796506044.938,198.255,INFO,stop,samples=0 errors=0 reinits=7 recoveries=0

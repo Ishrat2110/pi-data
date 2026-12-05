@@ -30,3 +30,5 @@ timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-05T15:20:46.312-06:00,1796505646.313,314.907,WARN,reinit,sensor not initialised
 2026-12-05T15:20:47.153-06:00,1796505647.154,315.748,ERROR,init_failed,attempt 11: [Errno 6] No such device or address
 2026-12-05T15:20:47.161-06:00,1796505647.162,315.756,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-05T15:21:38.785-06:00,1796505698.786,367.380,INFO,stop,samples=0 errors=0 reinits=10 recoveries=0
+2026-12-05T15:24:44.006-06:00,1796505884.006,37.324,INFO,start,iface=i2c bus=3 interval_s=2 pid=1664
