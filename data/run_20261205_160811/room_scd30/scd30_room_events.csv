@@ -61,3 +61,8 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-05T16:14:39.668-06:00,1796508879.669,293.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
 2026-12-05T16:14:49.669-06:00,1796508889.669,303.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
 2026-12-05T16:14:59.669-06:00,1796508899.669,313.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:15:09.669-06:00,1796508909.670,323.686,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:15:19.673-06:00,1796508919.674,333.690,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-05T16:15:21.538-06:00,1796508921.538,335.554,INFO,usb_bridge,SCD30 USB bridge
+2026-12-05T16:15:21.586-06:00,1796508921.587,335.603,INFO,usb_bridge,init ok interval_s=2 asc=0 altitude_m=360
+2026-12-05T16:15:54.920-06:00,1796508954.921,368.937,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00

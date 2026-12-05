@@ -1,0 +1,3 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-05T16:18:41.621-06:00,1796509121.621,535.638,INFO,usb_bridge,SCD30 USB bridge
+2026-12-05T16:18:41.669-06:00,1796509121.670,535.686,INFO,usb_bridge,init ok interval_s=2 asc=0 altitude_m=360

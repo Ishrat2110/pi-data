@@ -1,0 +1,4 @@
+timestamp,minute_start,minute_end,inside_n,inside_co2_ppm_mean,inside_co2_ppm_sd,inside_temp_c_mean,inside_temp_c_sd,inside_rh_pct_mean,inside_rh_pct_sd,room_n,room_co2_ppm_mean,room_co2_ppm_sd,room_temp_c_mean,room_temp_c_sd,room_rh_pct_mean,room_rh_pct_sd,ngm1_n,ngm1_adc_code_mean,ngm1_adc_code_sd,ngm1_uo_mv_mean,ngm1_uo_mv_sd,ngm1_module_temp_c_mean,ngm1_module_temp_c_sd,clock_corrected_n
+2026-12-05T16:16:00-06:00,2026-12-05T16:15:00-06:00,2026-12-05T16:16:00-06:00,1,849.010,,27.960,,31.070,,1,1100.430,,26.990,,34.200,,0,,,,,,,0
+2026-12-05T16:17:00-06:00,2026-12-05T16:16:00-06:00,2026-12-05T16:17:00-06:00,28,848.558,0.961,27.974,0.022,31.030,0.038,28,880.460,14.802,27.054,0.045,34.076,0.155,0,,,,,,,0
+2026-12-05T16:18:00-06:00,2026-12-05T16:17:00-06:00,2026-12-05T16:18:00-06:00,25,844.079,1.174,27.998,0.014,31.022,0.044,25,887.692,6.175,27.210,0.051,33.805,0.253,1,-672.000,,-20.600,,27.000,,0
