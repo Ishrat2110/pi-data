@@ -19,3 +19,4 @@ timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-05T15:04:40.280-06:00,1796504680.280,144.164,ERROR,init_failed,attempt 7: [Errno 6] No such device or address
 2026-12-05T15:04:40.290-06:00,1796504680.291,144.175,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
 2026-12-05T15:05:05.101-06:00,1796504705.102,168.985,INFO,stop,samples=0 errors=0 reinits=6 recoveries=0
+2026-12-05T15:12:29.220-06:00,1796505149.221,35.966,INFO,start,iface=i2c bus=3 interval_s=2 pid=1625
