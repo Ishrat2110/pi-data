@@ -1,0 +1,63 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-05T16:10:52.137-06:00,1796508652.138,66.154,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:11:02.137-06:00,1796508662.138,76.154,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:11:12.138-06:00,1796508672.138,86.154,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:11:22.142-06:00,1796508682.143,96.159,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-05T16:11:24.206-06:00,1796508684.206,98.222,INFO,usb_bridge,SCD30 bench test
+2026-12-05T16:11:24.206-06:00,1796508684.206,98.222,INFO,usb_bridge,I2C scan...
+2026-12-05T16:11:24.230-06:00,1796508684.230,98.246,INFO,usb_bridge,device at 0x61
+2026-12-05T16:11:24.271-06:00,1796508684.272,98.288,INFO,usb_bridge,PASS: SCD30 found and initialised.
+2026-12-05T16:11:24.275-06:00,1796508684.276,98.292,INFO,usb_bridge,--- SCD30 config (read only) ---
+2026-12-05T16:11:24.276-06:00,1796508684.276,98.292,INFO,usb_bridge,Measurement interval (s): 2
+2026-12-05T16:11:24.279-06:00,1796508684.280,98.296,INFO,usb_bridge,ASC enabled:              no
+2026-12-05T16:11:24.287-06:00,1796508684.288,98.304,INFO,usb_bridge,FRC reference (ppm):      400
+2026-12-05T16:11:24.291-06:00,1796508684.292,98.308,INFO,usb_bridge,Altitude offset (m):      360
+2026-12-05T16:11:24.295-06:00,1796508684.296,98.312,INFO,usb_bridge,Temperature offset (C):   0.00
+2026-12-05T16:11:24.299-06:00,1796508684.300,98.316,INFO,usb_bridge,--------------------------------
+2026-12-05T16:11:24.304-06:00,1796508684.304,98.320,INFO,usb_bridge,First reading takes ~2-5 s. Breathe on it to confirm CO2 response.
+2026-12-05T16:11:42.335-06:00,1796508702.336,116.352,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-05T16:11:45.340-06:00,1796508705.340,119.356,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-05T16:11:47.408-06:00,1796508707.408,121.424,INFO,usb_bridge,SCD30 bench test
+2026-12-05T16:11:47.408-06:00,1796508707.409,121.425,INFO,usb_bridge,I2C scan...
+2026-12-05T16:11:47.429-06:00,1796508707.429,121.445,INFO,usb_bridge,device at 0x61
+2026-12-05T16:11:47.474-06:00,1796508707.474,121.490,INFO,usb_bridge,PASS: SCD30 found and initialised.
+2026-12-05T16:11:47.474-06:00,1796508707.475,121.491,INFO,usb_bridge,--- SCD30 config (read only) ---
+2026-12-05T16:11:47.478-06:00,1796508707.478,121.494,INFO,usb_bridge,Measurement interval (s): 2
+2026-12-05T16:11:47.482-06:00,1796508707.482,121.498,INFO,usb_bridge,ASC enabled:              no
+2026-12-05T16:11:47.486-06:00,1796508707.486,121.502,INFO,usb_bridge,FRC reference (ppm):      400
+2026-12-05T16:11:47.494-06:00,1796508707.494,121.510,INFO,usb_bridge,Altitude offset (m):      360
+2026-12-05T16:11:47.499-06:00,1796508707.499,121.515,INFO,usb_bridge,Temperature offset (C):   0.00
+2026-12-05T16:11:47.503-06:00,1796508707.503,121.519,INFO,usb_bridge,--------------------------------
+2026-12-05T16:11:47.507-06:00,1796508707.507,121.523,INFO,usb_bridge,First reading takes ~2-5 s. Breathe on it to confirm CO2 response.
+2026-12-05T16:12:05.534-06:00,1796508725.535,139.551,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-05T16:12:08.538-06:00,1796508728.539,142.555,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-05T16:12:10.607-06:00,1796508730.608,144.624,INFO,usb_bridge,SCD30 bench test
+2026-12-05T16:12:10.608-06:00,1796508730.608,144.624,INFO,usb_bridge,I2C scan...
+2026-12-05T16:12:10.627-06:00,1796508730.628,144.644,INFO,usb_bridge,device at 0x61
+2026-12-05T16:12:10.672-06:00,1796508730.673,144.689,INFO,usb_bridge,PASS: SCD30 found and initialised.
+2026-12-05T16:12:10.673-06:00,1796508730.673,144.689,INFO,usb_bridge,--- SCD30 config (read only) ---
+2026-12-05T16:12:10.677-06:00,1796508730.677,144.693,INFO,usb_bridge,Measurement interval (s): 2
+2026-12-05T16:12:10.680-06:00,1796508730.681,144.697,INFO,usb_bridge,ASC enabled:              no
+2026-12-05T16:12:10.684-06:00,1796508730.685,144.701,INFO,usb_bridge,FRC reference (ppm):      400
+2026-12-05T16:12:10.693-06:00,1796508730.694,144.710,INFO,usb_bridge,Altitude offset (m):      360
+2026-12-05T16:12:10.697-06:00,1796508730.698,144.714,INFO,usb_bridge,Temperature offset (C):   0.00
+2026-12-05T16:12:10.701-06:00,1796508730.702,144.718,INFO,usb_bridge,--------------------------------
+2026-12-05T16:12:10.705-06:00,1796508730.706,144.722,INFO,usb_bridge,First reading takes ~2-5 s. Breathe on it to confirm CO2 response.
+2026-12-05T16:12:16.664-06:00,1796508736.664,150.680,ERROR,usb_bridge,serial SerialException('device reports readiness to read but returned no data (device disconnected or multiple access on port?)')
+2026-12-05T16:12:19.664-06:00,1796508739.664,153.681,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:12:29.664-06:00,1796508749.665,163.681,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:12:39.665-06:00,1796508759.665,173.681,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:12:49.665-06:00,1796508769.665,183.682,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:12:59.665-06:00,1796508779.666,193.682,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:13:09.665-06:00,1796508789.666,203.682,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:13:19.666-06:00,1796508799.666,213.682,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:13:29.666-06:00,1796508809.667,223.683,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:13:39.666-06:00,1796508819.667,233.683,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:13:49.667-06:00,1796508829.667,243.683,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:13:59.667-06:00,1796508839.668,253.684,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:14:09.667-06:00,1796508849.668,263.684,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:14:19.668-06:00,1796508859.668,273.684,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:14:29.668-06:00,1796508869.668,283.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:14:39.668-06:00,1796508879.669,293.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:14:49.669-06:00,1796508889.669,303.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-05T16:14:59.669-06:00,1796508899.669,313.685,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
