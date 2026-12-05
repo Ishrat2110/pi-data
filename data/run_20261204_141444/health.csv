@@ -1,0 +1,2 @@
+timestamp_iso,unix_s,monotonic_s,cpu_temp_c,throttled,disk_free_mb,ntp_synced,wall_minus_mono_s,clock_step_s,scd_ok,scd_err,scd_reinits,ngm_ok,ngm_unparsed,ngm_reconnects,scd_bus_recoveries
+2026-12-04T14:14:45.494-06:00,1796415285.494,6.841,50.1,0x0,107877,no,1796415278.653,,0,0,0,0,0,0,0

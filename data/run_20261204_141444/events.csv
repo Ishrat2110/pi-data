@@ -1,0 +1,21 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-04T14:14:45.129-06:00,1796415285.129,6.476,INFO,main,"start host=amiraspi run_dir=/home/ishrat/data/run_20261204_141444 ntp_synced=no args={'outdir': '/home/ishrat/data', 'ngm_port': '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00', 'scd_interval': 2, 'duration': 0, 'no_scd': False, 'no_ngm': False, 'no_bus_recovery': False}"
+2026-12-04T14:14:45.419-06:00,1796415285.420,6.767,INFO,scd30,bus recovery available (sudo rule ok)
+2026-12-04T14:14:45.495-06:00,1796415285.496,6.842,ERROR,scd30,"init failed (1): OSError(121, 'Remote I/O error')"
+2026-12-04T14:14:45.499-06:00,1796415285.500,6.846,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
+2026-12-04T14:14:50.506-06:00,1796415290.507,11.854,ERROR,scd30,"init failed (2): OSError(121, 'Remote I/O error')"
+2026-12-04T14:14:55.523-06:00,1796415295.523,16.870,WARN,scd30,attempting I2C bus recovery
+2026-12-04T14:14:56.660-06:00,1796415296.660,18.007,ERROR,scd30,"bus recovery rc=3: bus released but 0x61 not answering, check sensor power and wiring [idle SDA=1 SCL=1 | pulses=0 after SDA=1 SCL=1 | 0x61 absent]"
+2026-12-04T14:14:56.665-06:00,1796415296.665,18.012,ERROR,scd30,"init failed (3): OSError(121, 'Remote I/O error')"
+2026-12-04T14:15:01.671-06:00,1796415301.671,23.018,ERROR,scd30,"init failed (4): OSError(121, 'Remote I/O error')"
+2026-12-04T14:15:06.688-06:00,1796415306.688,28.035,ERROR,scd30,"init failed (5): OSError(121, 'Remote I/O error')"
+2026-12-04T14:15:11.701-06:00,1796415311.701,33.048,ERROR,scd30,"init failed (6): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:23.929-06:00,1796415383.929,38.059,ERROR,scd30,"init failed (7): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:28.940-06:00,1796415388.940,43.070,ERROR,scd30,"init failed (8): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:33.952-06:00,1796415393.952,48.081,WARN,scd30,attempting I2C bus recovery
+2026-12-04T14:16:35.006-06:00,1796415395.007,49.136,ERROR,scd30,"bus recovery rc=3: bus released but 0x61 not answering, check sensor power and wiring [idle SDA=1 SCL=1 | pulses=0 after SDA=1 SCL=1 | 0x61 absent]"
+2026-12-04T14:16:35.019-06:00,1796415395.020,49.149,ERROR,scd30,"init failed (9): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:40.026-06:00,1796415400.026,54.155,ERROR,scd30,"init failed (10): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:45.038-06:00,1796415405.039,59.168,ERROR,scd30,"init failed (11): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:45.046-06:00,1796415405.046,59.175,INFO,main,"signal SIGTERM received, stopping"
+2026-12-04T14:16:45.756-06:00,1796415405.757,59.886,INFO,main,stop scd_ok=0 scd_err=0 scd_reinits=0 scd_bus_recoveries=2 ngm_ok=3 ngm_unparsed=0 ngm_reconnects=0 ntp_synced=yes

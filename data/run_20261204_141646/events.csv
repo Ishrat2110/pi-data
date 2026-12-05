@@ -1,0 +1,33 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-04T14:16:46.748-06:00,1796415406.748,60.877,INFO,main,"start host=amiraspi run_dir=/home/ishrat/data/run_20261204_141646 ntp_synced=yes args={'outdir': '/home/ishrat/data', 'ngm_port': '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00', 'scd_interval': 2, 'duration': 0, 'no_scd': False, 'no_ngm': False, 'no_bus_recovery': False}"
+2026-12-04T14:16:46.760-06:00,1796415406.760,60.889,INFO,scd30,bus recovery available (sudo rule ok)
+2026-12-04T14:16:46.780-06:00,1796415406.780,60.909,ERROR,scd30,"init failed (1): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:46.780-06:00,1796415406.780,60.910,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
+2026-12-04T14:16:51.784-06:00,1796415411.785,65.914,ERROR,scd30,"init failed (2): OSError(121, 'Remote I/O error')"
+2026-12-04T14:16:56.793-06:00,1796415416.794,70.923,WARN,scd30,attempting I2C bus recovery
+2026-12-04T14:16:57.861-06:00,1796415417.861,71.991,ERROR,scd30,"bus recovery rc=3: bus released but 0x61 not answering, check sensor power and wiring [idle SDA=1 SCL=1 | pulses=0 after SDA=1 SCL=1 | 0x61 absent]"
+2026-12-04T14:16:57.872-06:00,1796415417.872,72.002,ERROR,scd30,"init failed (3): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:02.878-06:00,1796415422.878,77.007,ERROR,scd30,"init failed (4): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:07.890-06:00,1796415427.891,82.020,ERROR,scd30,"init failed (5): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:12.902-06:00,1796415432.903,87.032,ERROR,scd30,"init failed (6): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:17.922-06:00,1796415437.923,92.052,ERROR,scd30,"init failed (7): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:22.934-06:00,1796415442.934,97.063,ERROR,scd30,"init failed (8): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:27.944-06:00,1796415447.944,102.073,WARN,scd30,attempting I2C bus recovery
+2026-12-04T14:17:29.011-06:00,1796415449.011,103.140,ERROR,scd30,"bus recovery rc=3: bus released but 0x61 not answering, check sensor power and wiring [idle SDA=1 SCL=1 | pulses=0 after SDA=1 SCL=1 | 0x61 absent]"
+2026-12-04T14:17:29.020-06:00,1796415449.020,103.150,ERROR,scd30,"init failed (9): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:34.026-06:00,1796415454.027,108.156,ERROR,scd30,"init failed (10): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:39.038-06:00,1796415459.039,113.168,ERROR,scd30,"init failed (11): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:44.048-06:00,1796415464.048,118.178,ERROR,scd30,"init failed (12): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:49.058-06:00,1796415469.059,123.188,ERROR,scd30,"init failed (13): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:54.069-06:00,1796415474.069,128.199,ERROR,scd30,"init failed (14): OSError(121, 'Remote I/O error')"
+2026-12-04T14:17:59.080-06:00,1796415479.081,133.210,ERROR,scd30,"init failed (15): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:04.094-06:00,1796415484.095,138.224,ERROR,scd30,"init failed (16): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:09.105-06:00,1796415489.105,143.234,ERROR,scd30,"init failed (17): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:14.115-06:00,1796415494.116,148.245,ERROR,scd30,"init failed (18): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:19.125-06:00,1796415499.126,153.255,ERROR,scd30,"init failed (19): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:24.137-06:00,1796415504.137,158.267,ERROR,scd30,"init failed (20): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:29.151-06:00,1796415509.151,163.281,WARN,scd30,attempting I2C bus recovery
+2026-12-04T14:18:30.207-06:00,1796415510.207,164.336,ERROR,scd30,"bus recovery rc=3: bus released but 0x61 not answering, check sensor power and wiring [idle SDA=1 SCL=1 | pulses=0 after SDA=1 SCL=1 | 0x61 absent]"
+2026-12-04T14:18:30.217-06:00,1796415510.217,164.347,ERROR,scd30,"init failed (21): OSError(121, 'Remote I/O error')"
+2026-12-04T14:18:34.639-06:00,1796415514.640,168.769,INFO,main,"signal SIGTERM received, stopping"
+2026-12-04T14:18:34.788-06:00,1796415514.789,168.918,INFO,main,stop scd_ok=0 scd_err=0 scd_reinits=0 scd_bus_recoveries=3 ngm_ok=5 ngm_unparsed=0 ngm_reconnects=0 ntp_synced=yes

@@ -1,0 +1,22 @@
+timestamp_iso,unix_s,monotonic_s,level,event,detail
+2026-12-04T14:16:47.570-06:00,1796415407.571,61.700,ERROR,init_failed,attempt 1: [Errno 6] No such device or address
+2026-12-04T14:16:47.581-06:00,1796415407.581,61.711,WARN,reinit,sensor not initialised
+2026-12-04T14:16:48.414-06:00,1796415408.415,62.544,ERROR,init_failed,attempt 2: [Errno 6] No such device or address
+2026-12-04T14:16:48.424-06:00,1796415408.425,62.554,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-04T14:16:58.428-06:00,1796415418.429,72.558,WARN,reinit,sensor not initialised
+2026-12-04T14:16:59.266-06:00,1796415419.267,73.396,ERROR,init_failed,attempt 3: [Errno 6] No such device or address
+2026-12-04T14:16:59.276-06:00,1796415419.276,73.406,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-04T14:17:14.279-06:00,1796415434.280,88.409,WARN,reinit,sensor not initialised
+2026-12-04T14:17:15.118-06:00,1796415435.119,89.248,ERROR,init_failed,attempt 4: [Errno 6] No such device or address
+2026-12-04T14:17:15.127-06:00,1796415435.128,89.257,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-04T14:17:35.134-06:00,1796415455.134,109.263,WARN,reinit,sensor not initialised
+2026-12-04T14:17:35.974-06:00,1796415455.975,110.104,ERROR,init_failed,attempt 5: [Errno 6] No such device or address
+2026-12-04T14:17:35.978-06:00,1796415455.978,110.107,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-04T14:18:00.981-06:00,1796415480.982,135.111,WARN,reinit,sensor not initialised
+2026-12-04T14:18:01.822-06:00,1796415481.823,135.952,ERROR,init_failed,attempt 6: [Errno 6] No such device or address
+2026-12-04T14:18:01.832-06:00,1796415481.832,135.962,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-04T14:18:31.836-06:00,1796415511.836,165.965,WARN,reinit,sensor not initialised
+2026-12-04T14:18:32.674-06:00,1796415512.675,166.804,ERROR,init_failed,attempt 7: [Errno 6] No such device or address
+2026-12-04T14:18:32.684-06:00,1796415512.684,166.813,WARN,recovery_skipped,/usr/local/sbin/i2c_recover_gpio.sh not installed
+2026-12-04T14:18:34.688-06:00,1796415514.688,168.817,INFO,stop,samples=0 errors=0 reinits=6 recoveries=0
+2026-12-04T14:21:10.162-06:00,1796415670.162,12.464,INFO,start,iface=i2c bus=3 interval_s=2 pid=701
