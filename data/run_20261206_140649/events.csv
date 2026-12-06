@@ -7,3 +7,4 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-06T15:11:43.442-06:00,1796591503.443,74.186,WARN,clock,wall clock stepped +3833.197 s relative to monotonic
 2026-12-06T15:16:38.006-06:00,1796591798.006,368.750,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
 2026-12-06T15:16:38.526-06:00,1796591798.527,369.270,WARN,scd30,"read error 2: OSError(121, 'Remote I/O error')"
+2026-12-06T15:57:49.855-06:00,1796594269.856,2840.599,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
