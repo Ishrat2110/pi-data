@@ -9,3 +9,6 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-06T14:05:46.829-06:00,1796587546.830,78960.846,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
 2026-12-06T14:05:56.830-06:00,1796587556.830,78970.846,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
 2026-12-06T14:06:06.830-06:00,1796587566.831,78980.847,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:06:16.830-06:00,1796587576.831,78990.847,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:06:26.831-06:00,1796587586.831,79000.847,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:06:36.831-06:00,1796587596.832,79010.848,ERROR,usb_bridge,no Uno found in /dev/serial/by-id

@@ -1,0 +1,4 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-06T14:06:50.061-06:00,1796587610.062,14.002,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T14:06:51.924-06:00,1796587611.924,15.865,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T14:06:51.969-06:00,1796587611.969,15.909,INFO,usb_bridge,init ok interval_s=2 asc=0 altitude_m=360

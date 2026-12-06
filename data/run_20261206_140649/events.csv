@@ -1,0 +1,7 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-06T14:06:49.742-06:00,1796587609.743,13.683,INFO,main,"start host=amiraspi run_dir=/home/ishrat/data/run_20261206_140649 ntp_synced=no args={'outdir': '/home/ishrat/data', 'ngm_port': '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00', 'scd_interval': 2, 'duration': 0, 'no_scd': False, 'no_ngm': False, 'no_bus_recovery': False}"
+2026-12-06T14:06:50.145-06:00,1796587610.146,14.086,INFO,scd30,bus recovery available (sudo rule ok)
+2026-12-06T14:06:50.216-06:00,1796587610.217,14.157,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
+2026-12-06T14:06:50.258-06:00,1796587610.259,14.199,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
+2026-12-06T14:06:50.284-06:00,1796587610.285,14.225,INFO,scd30,first sample after start discarded (stale buffer)
+2026-12-06T15:11:43.442-06:00,1796591503.443,74.186,WARN,clock,wall clock stepped +3833.197 s relative to monotonic
