@@ -1,3 +1,11 @@
 timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-05T16:18:41.621-06:00,1796509121.621,535.638,INFO,usb_bridge,SCD30 USB bridge
 2026-12-05T16:18:41.669-06:00,1796509121.670,535.686,INFO,usb_bridge,init ok interval_s=2 asc=0 altitude_m=360
+2026-12-06T14:05:03.828-06:00,1796587503.828,78917.844,ERROR,usb_bridge,serial SerialException('device reports readiness to read but returned no data (device disconnected or multiple access on port?)')
+2026-12-06T14:05:06.828-06:00,1796587506.829,78920.845,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:05:16.828-06:00,1796587516.829,78930.845,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:05:26.829-06:00,1796587526.829,78940.845,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:05:36.829-06:00,1796587536.830,78950.846,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:05:46.829-06:00,1796587546.830,78960.846,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:05:56.830-06:00,1796587556.830,78970.846,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-06T14:06:06.830-06:00,1796587566.831,78980.847,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
