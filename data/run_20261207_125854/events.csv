@@ -4,3 +4,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-07T12:58:55.198-06:00,1796669935.198,9.088,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
 2026-12-07T12:58:55.238-06:00,1796669935.239,9.128,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
 2026-12-07T12:58:55.264-06:00,1796669935.265,9.154,INFO,scd30,first sample after start discarded (stale buffer)
+2026-12-07T13:04:25.821-06:00,1796670265.822,339.711,INFO,main,"signal SIGTERM received, stopping"
+2026-12-07T13:04:26.065-06:00,1796670266.066,339.955,INFO,main,stop scd_ok=155 scd_err=0 scd_reinits=0 scd_bus_recoveries=0 ngm_ok=16 ngm_unparsed=0 ngm_reconnects=0 ntp_synced=yes
