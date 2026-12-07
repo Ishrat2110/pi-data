@@ -1,0 +1,2 @@
+timestamp,minute_start,minute_end,ngm1_n,ngm1_adc_code_mean,ngm1_adc_code_sd,ngm1_uo_mv_mean,ngm1_uo_mv_sd,ngm1_module_temp_c_mean,ngm1_module_temp_c_sd,clock_corrected_n
+2026-12-06T21:25:00-06:00,2026-12-06T21:24:00-06:00,2026-12-06T21:25:00-06:00,2,-676.500,0.707,-20.700,0.000,39.000,0.000,1

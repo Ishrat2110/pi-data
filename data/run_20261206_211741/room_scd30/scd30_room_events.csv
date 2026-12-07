@@ -1,0 +1,149 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-06T21:17:42.149-06:00,1796613462.149,9.203,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:17:44.018-06:00,1796613464.018,11.072,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:17:44.043-06:00,1796613464.043,11.097,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:46.070-06:00,1796613466.070,13.124,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:48.097-06:00,1796613468.098,15.152,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:50.129-06:00,1796613470.130,17.183,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:52.156-06:00,1796613472.157,19.211,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:54.183-06:00,1796613474.184,21.238,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:56.215-06:00,1796613476.216,23.270,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:17:58.242-06:00,1796613478.243,25.297,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:00.270-06:00,1796613480.270,27.324,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:02.272-06:00,1796613482.272,29.326,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:18:05.275-06:00,1796613485.275,32.329,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:18:07.147-06:00,1796613487.147,34.201,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:18:07.171-06:00,1796613487.172,34.225,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:09.199-06:00,1796613489.200,36.253,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:37.667-06:00,1796613517.668,38.284,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:39.695-06:00,1796613519.695,40.312,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:41.723-06:00,1796613521.723,42.340,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:43.754-06:00,1796613523.754,44.371,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:45.781-06:00,1796613525.782,46.398,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:47.809-06:00,1796613527.810,48.426,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:49.840-06:00,1796613529.841,50.457,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:51.842-06:00,1796613531.843,52.459,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:18:54.846-06:00,1796613534.847,55.463,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:18:56.718-06:00,1796613536.718,57.335,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:18:56.742-06:00,1796613536.742,57.359,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:18:58.770-06:00,1796613538.770,59.387,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:00.801-06:00,1796613540.801,61.418,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:02.828-06:00,1796613542.828,63.445,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:04.856-06:00,1796613544.857,65.473,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:06.887-06:00,1796613546.888,67.504,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:08.914-06:00,1796613548.915,69.531,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:10.943-06:00,1796613550.943,71.560,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:12.974-06:00,1796613552.974,73.591,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:14.975-06:00,1796613554.976,75.592,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:19:17.979-06:00,1796613557.980,78.596,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:19:19.851-06:00,1796613559.851,80.468,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:19:19.876-06:00,1796613559.876,80.493,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:21.903-06:00,1796613561.903,82.520,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:23.935-06:00,1796613563.936,84.552,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:25.962-06:00,1796613565.963,86.579,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:27.990-06:00,1796613567.990,88.607,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:30.022-06:00,1796613570.022,90.639,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:32.049-06:00,1796613572.049,92.666,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:34.076-06:00,1796613574.077,94.693,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:36.108-06:00,1796613576.109,96.725,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:38.110-06:00,1796613578.111,98.727,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:19:41.114-06:00,1796613581.115,101.731,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:19:42.985-06:00,1796613582.985,103.602,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:19:43.009-06:00,1796613583.010,103.626,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:45.041-06:00,1796613585.041,105.658,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:47.069-06:00,1796613587.069,107.686,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:49.096-06:00,1796613589.097,109.713,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:51.127-06:00,1796613591.128,111.744,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:53.155-06:00,1796613593.156,113.772,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:55.182-06:00,1796613595.183,115.799,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:57.213-06:00,1796613597.214,117.830,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:19:59.242-06:00,1796613599.242,119.859,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:01.244-06:00,1796613601.244,121.861,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:20:04.248-06:00,1796613604.248,124.865,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:20:06.118-06:00,1796613606.119,126.735,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:20:06.143-06:00,1796613606.143,126.760,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:08.174-06:00,1796613608.174,128.791,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:10.201-06:00,1796613610.202,130.818,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:12.229-06:00,1796613612.230,132.846,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:14.260-06:00,1796613614.261,134.877,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:16.288-06:00,1796613616.288,136.905,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:18.316-06:00,1796613618.316,138.933,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:20.347-06:00,1796613620.347,140.964,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:22.374-06:00,1796613622.374,142.991,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:24.376-06:00,1796613624.377,144.993,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:20:27.381-06:00,1796613627.382,147.998,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:20:29.251-06:00,1796613629.252,149.868,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:20:29.275-06:00,1796613629.276,149.892,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:31.307-06:00,1796613631.308,151.924,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:33.334-06:00,1796613633.335,153.951,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:35.362-06:00,1796613635.362,155.979,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:37.394-06:00,1796613637.394,158.011,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:39.421-06:00,1796613639.421,160.038,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:41.448-06:00,1796613641.448,162.065,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:43.480-06:00,1796613643.480,164.097,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:45.507-06:00,1796613645.508,166.124,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:47.509-06:00,1796613647.510,168.126,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:20:50.513-06:00,1796613650.514,171.130,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:20:52.384-06:00,1796613652.385,173.001,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:20:52.408-06:00,1796613652.409,173.025,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:54.440-06:00,1796613654.440,175.057,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:56.468-06:00,1796613656.468,177.085,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:20:58.495-06:00,1796613658.495,179.112,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:00.527-06:00,1796613660.527,181.144,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:02.554-06:00,1796613662.554,183.171,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:04.581-06:00,1796613664.581,185.198,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:06.613-06:00,1796613666.613,187.230,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:08.640-06:00,1796613668.641,189.257,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:10.642-06:00,1796613670.643,191.259,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:21:13.646-06:00,1796613673.647,194.263,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:21:15.517-06:00,1796613675.517,196.134,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:21:15.541-06:00,1796613675.542,196.158,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:17.573-06:00,1796613677.573,198.190,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:19.601-06:00,1796613679.601,200.218,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:21.628-06:00,1796613681.628,202.245,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:23.659-06:00,1796613683.659,204.276,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:25.687-06:00,1796613685.688,206.304,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:27.714-06:00,1796613687.715,208.331,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:29.745-06:00,1796613689.746,210.362,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:31.773-06:00,1796613691.774,212.390,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:33.776-06:00,1796613693.776,214.393,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:21:36.780-06:00,1796613696.780,217.397,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:21:38.650-06:00,1796613698.650,219.267,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:21:38.675-06:00,1796613698.675,219.292,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:40.706-06:00,1796613700.706,221.323,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:42.733-06:00,1796613702.734,223.350,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:44.761-06:00,1796613704.762,225.378,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:46.792-06:00,1796613706.793,227.409,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:48.819-06:00,1796613708.820,229.436,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:50.847-06:00,1796613710.848,231.464,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:52.878-06:00,1796613712.879,233.495,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:54.907-06:00,1796613714.907,235.524,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:21:56.909-06:00,1796613716.909,237.526,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:21:59.913-06:00,1796613719.913,240.530,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:22:01.783-06:00,1796613721.783,242.400,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:22:01.808-06:00,1796613721.808,242.425,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:03.839-06:00,1796613723.839,244.456,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:05.866-06:00,1796613725.867,246.483,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:07.894-06:00,1796613727.895,248.511,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:09.925-06:00,1796613729.926,250.542,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:11.952-06:00,1796613731.953,252.569,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:13.981-06:00,1796613733.981,254.598,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:16.012-06:00,1796613736.012,256.629,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:18.039-06:00,1796613738.039,258.656,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:20.041-06:00,1796613740.042,260.658,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:22:23.045-06:00,1796613743.045,263.662,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:22:24.916-06:00,1796613744.917,265.533,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:22:24.940-06:00,1796613744.941,265.557,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:26.972-06:00,1796613746.973,267.589,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:28.999-06:00,1796613749.000,269.616,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:31.027-06:00,1796613751.027,271.644,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:33.059-06:00,1796613753.059,273.676,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:35.086-06:00,1796613755.086,275.703,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:37.113-06:00,1796613757.113,277.730,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:39.145-06:00,1796613759.145,279.762,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:41.172-06:00,1796613761.173,281.789,ERROR,usb_bridge,uno init_failed
+2026-12-06T21:22:43.174-06:00,1796613763.175,283.791,WARN,usb_bridge,no data for 20 s; reopening port
+2026-12-06T21:22:46.178-06:00,1796613766.179,286.795,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
+2026-12-06T21:22:48.050-06:00,1796613768.050,288.667,INFO,usb_bridge,SCD30 USB bridge
+2026-12-06T21:22:48.073-06:00,1796613768.074,288.690,ERROR,usb_bridge,uno init_failed
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   

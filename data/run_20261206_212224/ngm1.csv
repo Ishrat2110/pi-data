@@ -1,0 +1,3 @@
+timestamp_iso,unix_s,monotonic_s,seq,adc_code,uo_mv,module_temp_c,status,module_c_pct_unused,parsed,dup,raw_line
+2026-12-06T21:22:35.445-06:00,1796613755.446,16.885,1,-676,-20.7,39,0,0.04,1,0,"ADC Code: -676,  C: 0.04%, Uo:  -20.7mV, T:  39C, S:0"
+2026-12-06T21:24:22.309-06:00,1796613862.309,37.891,2,-677,-20.7,39,0,0.04,1,0,"ADC Code: -677,  C: 0.04%, Uo:  -20.7mV, T:  39C, S:0"
