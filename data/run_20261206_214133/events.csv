@@ -28,3 +28,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-07T09:42:22.836-06:00,1796658142.837,43235.296,WARN,scd30,"read error 2: OSError(121, 'Remote I/O error')"
 2026-12-07T11:05:27.608-06:00,1796663127.609,48220.068,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
 2026-12-07T12:28:21.424-06:00,1796668101.424,53193.884,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-07T12:37:27.301-06:00,1796668647.301,53739.761,INFO,main,"signal SIGTERM received, stopping"
+2026-12-07T12:37:28.209-06:00,1796668648.210,53740.669,INFO,main,stop scd_ok=25191 scd_err=23 scd_reinits=0 scd_bus_recoveries=0 ngm_ok=2558 ngm_unparsed=0 ngm_reconnects=0 ntp_synced=yes

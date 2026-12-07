@@ -34741,3 +34741,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-07T12:37:21.015-06:00,1796668641.015,53733.475,INFO,usb_bridge,port open /dev/serial/by-id/usb-Arduino__www.arduino.cc__0043_85937313337351717190-if00
 2026-12-07T12:37:22.889-06:00,1796668642.889,53735.349,INFO,usb_bridge,SCD30 USB bridge
 2026-12-07T12:37:22.914-06:00,1796668642.914,53735.374,ERROR,usb_bridge,uno init_failed
+2026-12-07T12:37:24.941-06:00,1796668644.942,53737.401,ERROR,usb_bridge,uno init_failed
+2026-12-07T12:37:26.969-06:00,1796668646.970,53739.429,ERROR,usb_bridge,uno init_failed
