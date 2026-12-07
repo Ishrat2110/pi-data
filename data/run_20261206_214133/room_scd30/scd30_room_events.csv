@@ -1289,3 +1289,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-06T23:26:15.477-06:00,1796621175.477,6267.937,ERROR,usb_bridge,uno bus_timeout
 2026-12-06T23:26:15.665-06:00,1796621175.666,6268.125,ERROR,usb_bridge,uno bus_timeout
 2026-12-06T23:26:35.567-06:00,1796621195.568,6288.027,ERROR,usb_bridge,uno bus_timeout
+2026-12-06T23:27:25.442-06:00,1796621245.443,6337.902,ERROR,usb_bridge,uno bus_timeout
+2026-12-06T23:27:25.536-06:00,1796621245.537,6337.996,ERROR,usb_bridge,uno bus_timeout
