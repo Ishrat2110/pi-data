@@ -34,3 +34,33 @@ timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-10T13:45:21.631-06:00,1796931921.632,274.300,ERROR,init_failed,attempt 8: [Errno 110] Connection timed out
 2026-12-10T13:46:01.637-06:00,1796931961.638,314.306,WARN,reinit,sensor not initialised
 2026-12-10T13:46:02.655-06:00,1796931962.656,315.324,ERROR,init_failed,attempt 9: [Errno 110] Connection timed out
+2026-12-10T13:46:47.665-06:00,1796932007.666,360.334,WARN,reinit,sensor not initialised
+2026-12-10T13:46:48.703-06:00,1796932008.704,361.372,ERROR,init_failed,attempt 10: [Errno 110] Connection timed out
+2026-12-10T13:47:38.713-06:00,1796932058.713,411.381,WARN,reinit,sensor not initialised
+2026-12-10T13:47:40.785-06:00,1796932060.786,413.454,INFO,sensor_config,i2c-2 fw=3.66 asc=0 interval_s=2 altitude_m=2 temp_offset_c=0.00 pressure_comp=0
+2026-12-10T13:47:48.783-06:00,1796932068.784,421.452,ERROR,read_error,1: [Errno 121] Remote I/O error
+2026-12-10T13:47:49.817-06:00,1796932069.817,422.485,ERROR,read_error,2: [Errno 110] Connection timed out
+2026-12-10T13:47:50.842-06:00,1796932070.842,423.510,ERROR,read_error,3: [Errno 110] Connection timed out
+2026-12-10T13:47:51.872-06:00,1796932071.872,424.540,ERROR,read_error,4: [Errno 110] Connection timed out
+2026-12-10T13:47:52.902-06:00,1796932072.902,425.570,ERROR,read_error,5: [Errno 110] Connection timed out
+2026-12-10T13:47:52.911-06:00,1796932072.911,425.579,WARN,reinit,5 consecutive read errors
+2026-12-10T13:47:52.935-06:00,1796932072.936,425.604,ERROR,init_failed,attempt 1: [Errno 110] Connection timed out
+2026-12-10T13:47:57.939-06:00,1796932077.939,430.608,WARN,reinit,sensor not initialised
+2026-12-10T13:48:00.959-06:00,1796932080.960,433.628,ERROR,init_failed,attempt 2: [Errno 110] Connection timed out
+2026-12-10T13:48:10.969-06:00,1796932090.969,443.637,WARN,reinit,sensor not initialised
+2026-12-10T13:48:13.042-06:00,1796932093.042,445.711,INFO,sensor_config,i2c-2 fw=3.66 asc=0 interval_s=2 altitude_m=2 temp_offset_c=0.00 pressure_comp=0
+2026-12-10T13:48:17.745-06:00,1796932097.745,450.413,ERROR,read_error,1: [Errno 121] Remote I/O error
+2026-12-10T13:48:35.097-06:00,1796932115.097,467.765,ERROR,read_error,1: [Errno 110] Connection timed out
+2026-12-10T13:48:36.178-06:00,1796932116.178,468.846,ERROR,read_error,2: [Errno 110] Connection timed out
+2026-12-10T13:48:37.259-06:00,1796932117.259,469.927,ERROR,read_error,3: [Errno 110] Connection timed out
+2026-12-10T13:48:38.289-06:00,1796932118.289,470.957,ERROR,read_error,4: [Errno 110] Connection timed out
+2026-12-10T13:48:39.318-06:00,1796932119.318,471.986,ERROR,read_error,5: [Errno 110] Connection timed out
+2026-12-10T13:48:39.327-06:00,1796932119.327,471.995,WARN,reinit,5 consecutive read errors
+2026-12-10T13:48:39.353-06:00,1796932119.353,472.021,ERROR,init_failed,attempt 1: [Errno 110] Connection timed out
+2026-12-10T13:48:44.357-06:00,1796932124.358,477.026,WARN,reinit,sensor not initialised
+2026-12-10T13:48:46.431-06:00,1796932126.431,479.100,INFO,sensor_config,i2c-2 fw=3.66 asc=0 interval_s=2 altitude_m=2 temp_offset_c=0.00 pressure_comp=0
+2026-12-10T13:50:38.360-06:00,1796932238.361,591.029,ERROR,read_error,1: [Errno 110] Connection timed out
+2026-12-10T13:50:39.386-06:00,1796932239.386,592.054,ERROR,read_error,2: [Errno 110] Connection timed out
+2026-12-10T13:50:40.415-06:00,1796932240.416,593.084,ERROR,read_error,3: [Errno 110] Connection timed out
+2026-12-10T13:50:41.025-06:00,1796932241.025,593.693,INFO,stop,samples=73 errors=19 reinits=21 recoveries=0
+2026-12-10T13:50:51.357-06:00,1796932251.358,10.284,INFO,start,iface=i2c bus=2 interval_s=2 pid=701

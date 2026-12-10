@@ -6,3 +6,11 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-10T13:38:32.112-06:00,1796931512.113,7.693,INFO,scd30,first sample after start discarded (stale buffer)
 2026-12-10T13:41:54.982-06:00,1796931714.982,67.650,WARN,clock,wall clock stepped +142.913 s relative to monotonic
 2026-12-10T13:43:55.217-06:00,1796931835.217,187.885,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-10T13:49:19.351-06:00,1796932159.351,512.019,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-10T13:50:07.212-06:00,1796932207.212,559.881,ERROR,ngm1,serial lost: SerialException('device reports readiness to read but returned no data (device disconnected or multiple access on port?)')
+2026-12-10T13:50:09.222-06:00,1796932209.222,561.890,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-10T13:50:14.234-06:00,1796932214.235,566.903,ERROR,ngm1,"open failed: SerialException(2, ""could not open port /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00: [Errno 2] No such file or directory: '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00'"")"
+2026-12-10T13:50:19.247-06:00,1796932219.248,571.916,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
+2026-12-10T13:50:19.748-06:00,1796932219.749,572.417,INFO,ngm1,unparsed line kept: 'ERR'
+2026-12-10T13:50:41.069-06:00,1796932241.069,593.737,INFO,main,"signal SIGTERM received, stopping"
+2026-12-10T13:50:41.167-06:00,1796932241.168,593.836,INFO,main,stop scd_ok=275 scd_err=2 scd_reinits=0 scd_bus_recoveries=0 ngm_ok=27 ngm_unparsed=1 ngm_reconnects=1 ntp_synced=unknown
