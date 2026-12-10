@@ -1,0 +1,36 @@
+timestamp_iso,unix_s,monotonic_s,level,event,detail
+2026-12-10T13:38:32.479-06:00,1796931512.479,8.060,ERROR,init_failed,attempt 1: [Errno 110] Connection timed out
+2026-12-10T13:38:32.496-06:00,1796931512.496,8.077,WARN,reinit,sensor not initialised
+2026-12-10T13:38:33.539-06:00,1796931513.539,9.120,ERROR,init_failed,attempt 2: [Errno 110] Connection timed out
+2026-12-10T13:38:43.546-06:00,1796931523.546,19.127,WARN,reinit,sensor not initialised
+2026-12-10T13:38:46.943-06:00,1796931526.943,22.524,ERROR,init_failed,attempt 3: [Errno 110] Connection timed out
+2026-12-10T13:41:24.867-06:00,1796931684.867,37.535,WARN,reinit,sensor not initialised
+2026-12-10T13:41:25.887-06:00,1796931685.888,38.556,ERROR,init_failed,attempt 4: [Errno 110] Connection timed out
+2026-12-10T13:41:45.897-06:00,1796931705.898,58.566,WARN,reinit,sensor not initialised
+2026-12-10T13:41:47.199-06:00,1796931707.200,59.868,ERROR,init_failed,attempt 5: [Errno 110] Connection timed out
+2026-12-10T13:42:12.209-06:00,1796931732.209,84.877,WARN,reinit,sensor not initialised
+2026-12-10T13:42:14.281-06:00,1796931734.282,86.950,INFO,sensor_config,i2c-2 fw=3.66 asc=0 interval_s=2 altitude_m=2 temp_offset_c=0.00 pressure_comp=0
+2026-12-10T13:42:16.635-06:00,1796931736.635,89.303,INFO,data_file,/home/ishrat/data/run_20261210_133831/room_scd30/scd30_room.csv
+2026-12-10T13:42:43.766-06:00,1796931763.766,116.434,ERROR,read_error,1: [Errno 121] Remote I/O error
+2026-12-10T13:42:44.838-06:00,1796931764.838,117.506,ERROR,read_error,2: [Errno 121] Remote I/O error
+2026-12-10T13:42:45.875-06:00,1796931765.875,118.543,ERROR,read_error,3: [Errno 121] Remote I/O error
+2026-12-10T13:42:46.971-06:00,1796931766.972,119.640,ERROR,read_error,4: [Errno 121] Remote I/O error
+2026-12-10T13:42:48.191-06:00,1796931768.192,120.860,ERROR,read_error,5: [Errno 121] Remote I/O error
+2026-12-10T13:42:48.201-06:00,1796931768.201,120.869,WARN,reinit,5 consecutive read errors
+2026-12-10T13:42:48.215-06:00,1796931768.216,120.884,ERROR,init_failed,attempt 1: [Errno 121] Remote I/O error
+2026-12-10T13:42:53.221-06:00,1796931773.221,125.889,WARN,reinit,sensor not initialised
+2026-12-10T13:42:55.803-06:00,1796931775.803,128.471,ERROR,init_failed,attempt 2: [Errno 121] Remote I/O error
+2026-12-10T13:43:05.813-06:00,1796931785.813,138.482,WARN,reinit,sensor not initialised
+2026-12-10T13:43:09.599-06:00,1796931789.600,142.268,ERROR,init_failed,attempt 3: [Errno 110] Connection timed out
+2026-12-10T13:43:24.609-06:00,1796931804.609,157.277,WARN,reinit,sensor not initialised
+2026-12-10T13:43:25.727-06:00,1796931805.728,158.396,ERROR,init_failed,attempt 4: [Errno 110] Connection timed out
+2026-12-10T13:43:45.737-06:00,1796931825.737,178.405,WARN,reinit,sensor not initialised
+2026-12-10T13:43:47.231-06:00,1796931827.232,179.900,ERROR,init_failed,attempt 5: [Errno 110] Connection timed out
+2026-12-10T13:44:12.241-06:00,1796931852.241,204.909,WARN,reinit,sensor not initialised
+2026-12-10T13:44:13.855-06:00,1796931853.856,206.524,ERROR,init_failed,attempt 6: [Errno 110] Connection timed out
+2026-12-10T13:44:43.860-06:00,1796931883.861,236.529,WARN,reinit,sensor not initialised
+2026-12-10T13:44:45.603-06:00,1796931885.604,238.272,ERROR,init_failed,attempt 7: [Errno 110] Connection timed out
+2026-12-10T13:45:20.609-06:00,1796931920.610,273.278,WARN,reinit,sensor not initialised
+2026-12-10T13:45:21.631-06:00,1796931921.632,274.300,ERROR,init_failed,attempt 8: [Errno 110] Connection timed out
+2026-12-10T13:46:01.637-06:00,1796931961.638,314.306,WARN,reinit,sensor not initialised
+2026-12-10T13:46:02.655-06:00,1796931962.656,315.324,ERROR,init_failed,attempt 9: [Errno 110] Connection timed out

@@ -20,3 +20,5 @@ timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-10T13:35:05.642-06:00,1796931305.643,246.097,ERROR,init_failed,attempt 10: [Errno 121] Remote I/O error
 2026-12-10T13:35:55.650-06:00,1796931355.650,296.105,WARN,reinit,sensor not initialised
 2026-12-10T13:35:56.661-06:00,1796931356.661,297.116,ERROR,init_failed,attempt 11: [Errno 110] Connection timed out
+2026-12-10T13:36:50.091-06:00,1796931410.092,350.546,INFO,stop,samples=0 errors=0 reinits=10 recoveries=0
+2026-12-10T13:38:31.370-06:00,1796931511.371,6.952,INFO,start,iface=i2c bus=2 interval_s=2 pid=699

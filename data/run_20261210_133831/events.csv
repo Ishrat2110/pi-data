@@ -1,0 +1,8 @@
+timestamp_iso,unix_s,monotonic_s,level,source,message
+2026-12-10T13:38:31.685-06:00,1796931511.685,7.266,INFO,main,"start host=amiraspi run_dir=/home/ishrat/data/run_20261210_133831 ntp_synced=no args={'outdir': '/home/ishrat/data', 'ngm_port': '/dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00', 'scd_interval': 2, 'duration': 0, 'no_scd': False, 'no_ngm': False, 'no_bus_recovery': False}"
+2026-12-10T13:38:31.977-06:00,1796931511.977,7.558,INFO,scd30,bus recovery available (sudo rule ok)
+2026-12-10T13:38:32.047-06:00,1796931512.048,7.629,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
+2026-12-10T13:38:32.088-06:00,1796931512.088,7.669,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
+2026-12-10T13:38:32.112-06:00,1796931512.113,7.693,INFO,scd30,first sample after start discarded (stale buffer)
+2026-12-10T13:41:54.982-06:00,1796931714.982,67.650,WARN,clock,wall clock stepped +142.913 s relative to monotonic
+2026-12-10T13:43:55.217-06:00,1796931835.217,187.885,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
