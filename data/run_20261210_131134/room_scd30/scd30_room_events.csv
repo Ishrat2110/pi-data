@@ -33,3 +33,50 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-10T13:18:43.004-06:00,1796930323.004,319.517,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
 2026-12-10T13:18:53.004-06:00,1796930333.005,329.517,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
 2026-12-10T13:19:03.004-06:00,1796930343.005,339.518,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:19:13.007-06:00,1796930353.007,349.520,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:19:23.007-06:00,1796930363.008,359.521,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:19:33.007-06:00,1796930373.008,369.521,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:19:43.008-06:00,1796930383.008,379.521,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:19:53.008-06:00,1796930393.009,389.521,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:20:03.008-06:00,1796930403.009,399.522,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:20:13.009-06:00,1796930413.009,409.522,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:20:23.009-06:00,1796930423.010,419.522,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:20:33.009-06:00,1796930433.010,429.523,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:20:43.010-06:00,1796930443.010,439.523,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:20:53.010-06:00,1796930453.011,449.524,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:21:03.010-06:00,1796930463.011,459.524,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:21:13.011-06:00,1796930473.011,469.524,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:21:23.011-06:00,1796930483.012,479.525,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:21:33.011-06:00,1796930493.012,489.525,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:21:43.012-06:00,1796930503.012,499.525,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:21:53.012-06:00,1796930513.013,509.526,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:22:03.013-06:00,1796930523.013,519.526,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:22:13.013-06:00,1796930533.013,529.526,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T13:22:18.926-06:00,1796930538.927,535.439,INFO,start,iface=i2c bus=2 interval_s=2 pid=2094
+2026-12-10T13:22:20.997-06:00,1796930540.998,537.511,INFO,sensor_config,i2c-2 fw=3.66 asc=0 interval_s=2 altitude_m=2 temp_offset_c=0.00 pressure_comp=0
+2026-12-10T13:22:23.348-06:00,1796930543.349,539.862,INFO,data_file,/home/ishrat/data/run_20261210_131134/room_scd30/scd30_room.csv
+2026-12-10T13:23:14.456-06:00,1796930594.456,590.969,ERROR,read_error,1: [Errno 121] Remote I/O error
+2026-12-10T13:23:16.500-06:00,1796930596.500,593.013,ERROR,read_error,2: [Errno 110] Connection timed out
+2026-12-10T13:23:17.742-06:00,1796930597.742,594.255,ERROR,read_error,3: [Errno 121] Remote I/O error
+2026-12-10T13:23:18.824-06:00,1796930598.824,595.337,ERROR,read_error,4: [Errno 110] Connection timed out
+2026-12-10T13:23:19.904-06:00,1796930599.905,596.418,ERROR,read_error,5: [Errno 121] Remote I/O error
+2026-12-10T13:23:19.914-06:00,1796930599.915,596.428,WARN,reinit,5 consecutive read errors
+2026-12-10T13:23:20.114-06:00,1796930600.114,596.627,ERROR,init_failed,attempt 1: [Errno 121] Remote I/O error
+2026-12-10T13:23:25.123-06:00,1796930605.124,601.637,WARN,reinit,sensor not initialised
+2026-12-10T13:23:26.139-06:00,1796930606.139,602.652,ERROR,init_failed,attempt 2: [Errno 110] Connection timed out
+2026-12-10T13:23:36.148-06:00,1796930616.148,612.661,WARN,reinit,sensor not initialised
+2026-12-10T13:23:37.179-06:00,1796930617.179,613.692,ERROR,init_failed,attempt 3: [Errno 110] Connection timed out
+2026-12-10T13:23:52.188-06:00,1796930632.189,628.702,WARN,reinit,sensor not initialised
+2026-12-10T13:23:52.922-06:00,1796930632.922,629.435,ERROR,init_failed,attempt 4: [Errno 121] Remote I/O error
+2026-12-10T13:24:12.932-06:00,1796930652.932,649.445,WARN,reinit,sensor not initialised
+2026-12-10T13:24:13.216-06:00,1796930653.216,649.729,ERROR,init_failed,attempt 5: [Errno 121] Remote I/O error
+2026-12-10T13:24:38.226-06:00,1796930678.226,674.739,WARN,reinit,sensor not initialised
+2026-12-10T13:24:41.403-06:00,1796930681.403,677.916,ERROR,init_failed,attempt 6: [Errno 110] Connection timed out
+2026-12-10T13:25:11.414-06:00,1796930711.415,707.928,WARN,reinit,sensor not initialised
+2026-12-10T13:25:12.443-06:00,1796930712.443,708.956,ERROR,init_failed,attempt 7: [Errno 110] Connection timed out
+2026-12-10T13:25:47.452-06:00,1796930747.453,743.965,WARN,reinit,sensor not initialised
+2026-12-10T13:25:48.475-06:00,1796930748.475,744.988,ERROR,init_failed,attempt 8: [Errno 110] Connection timed out
+2026-12-10T13:26:28.484-06:00,1796930788.485,784.998,WARN,reinit,sensor not initialised
+2026-12-10T13:26:29.499-06:00,1796930789.499,786.012,ERROR,init_failed,attempt 9: [Errno 110] Connection timed out
+2026-12-10T13:26:56.319-06:00,1796930816.320,812.833,INFO,stop,samples=24 errors=5 reinits=9 recoveries=0
+2026-12-10T13:27:08.337-06:00,1796930828.338,12.059,INFO,start,iface=i2c bus=2 interval_s=2 pid=698

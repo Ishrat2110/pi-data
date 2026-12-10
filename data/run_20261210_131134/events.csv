@@ -5,3 +5,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-10T13:11:35.662-06:00,1796929895.662,9.569,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
 2026-12-10T13:11:35.691-06:00,1796929895.692,9.599,INFO,scd30,first sample after start discarded (stale buffer)
 2026-12-10T13:14:33.037-06:00,1796930073.037,69.550,WARN,clock,wall clock stepped +117.394 s relative to monotonic
+2026-12-10T13:26:56.336-06:00,1796930816.337,812.850,INFO,main,"signal SIGTERM received, stopping"
+2026-12-10T13:26:56.587-06:00,1796930816.588,813.101,INFO,main,stop scd_ok=376 scd_err=0 scd_reinits=0 scd_bus_recoveries=0 ngm_ok=38 ngm_unparsed=0 ngm_reconnects=0 ntp_synced=unknown

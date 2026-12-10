@@ -1,0 +1,22 @@
+timestamp_iso,unix_s,monotonic_s,level,event,detail
+2026-12-10T13:27:09.525-06:00,1796930829.525,13.246,ERROR,init_failed,attempt 1: [Errno 121] Remote I/O error
+2026-12-10T13:27:09.676-06:00,1796930829.677,13.398,WARN,reinit,sensor not initialised
+2026-12-10T13:27:09.778-06:00,1796930829.778,13.499,ERROR,init_failed,attempt 2: [Errno 121] Remote I/O error
+2026-12-10T13:27:19.801-06:00,1796930839.802,23.523,WARN,reinit,sensor not initialised
+2026-12-10T13:27:22.170-06:00,1796930842.170,25.891,ERROR,init_failed,attempt 3: [Errno 121] Remote I/O error
+2026-12-10T13:31:40.595-06:00,1796931100.596,41.050,WARN,reinit,sensor not initialised
+2026-12-10T13:31:43.410-06:00,1796931103.411,43.865,ERROR,init_failed,attempt 4: [Errno 121] Remote I/O error
+2026-12-10T13:32:03.420-06:00,1796931123.421,63.876,WARN,reinit,sensor not initialised
+2026-12-10T13:32:04.437-06:00,1796931124.437,64.892,ERROR,init_failed,attempt 5: [Errno 110] Connection timed out
+2026-12-10T13:32:29.447-06:00,1796931149.447,89.902,WARN,reinit,sensor not initialised
+2026-12-10T13:32:30.485-06:00,1796931150.485,90.940,ERROR,init_failed,attempt 6: [Errno 110] Connection timed out
+2026-12-10T13:33:00.496-06:00,1796931180.497,120.951,WARN,reinit,sensor not initialised
+2026-12-10T13:33:02.453-06:00,1796931182.453,122.908,ERROR,init_failed,attempt 7: [Errno 110] Connection timed out
+2026-12-10T13:33:37.462-06:00,1796931217.462,157.917,WARN,reinit,sensor not initialised
+2026-12-10T13:33:38.613-06:00,1796931218.613,159.068,ERROR,init_failed,attempt 8: [Errno 110] Connection timed out
+2026-12-10T13:34:18.624-06:00,1796931258.624,199.079,WARN,reinit,sensor not initialised
+2026-12-10T13:34:20.085-06:00,1796931260.085,200.540,ERROR,init_failed,attempt 9: [Errno 110] Connection timed out
+2026-12-10T13:35:05.090-06:00,1796931305.090,245.545,WARN,reinit,sensor not initialised
+2026-12-10T13:35:05.642-06:00,1796931305.643,246.097,ERROR,init_failed,attempt 10: [Errno 121] Remote I/O error
+2026-12-10T13:35:55.650-06:00,1796931355.650,296.105,WARN,reinit,sensor not initialised
+2026-12-10T13:35:56.661-06:00,1796931356.661,297.116,ERROR,init_failed,attempt 11: [Errno 110] Connection timed out
