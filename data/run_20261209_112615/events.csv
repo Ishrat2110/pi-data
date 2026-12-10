@@ -28,3 +28,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-10T00:52:45.438-06:00,1796885565.438,48320.187,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
 2026-12-10T00:52:45.953-06:00,1796885565.953,48320.702,WARN,scd30,"read error 2: OSError(121, 'Remote I/O error')"
 2026-12-10T00:55:34.166-06:00,1796885734.167,48488.915,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-10T01:22:09.704-06:00,1796887329.704,50084.453,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-10T01:22:10.218-06:00,1796887330.219,50084.967,WARN,scd30,"read error 2: OSError(121, 'Remote I/O error')"
