@@ -1,0 +1,19 @@
+timestamp_iso,unix_s,monotonic_s,level,event,detail
+2026-12-10T14:01:28.466-06:00,1796932888.467,9.628,ERROR,init_failed,attempt 1: [Errno 110] Connection timed out
+2026-12-10T14:01:28.493-06:00,1796932888.494,9.655,WARN,reinit,sensor not initialised
+2026-12-10T14:01:29.522-06:00,1796932889.523,10.684,ERROR,init_failed,attempt 2: [Errno 110] Connection timed out
+2026-12-10T14:01:39.537-06:00,1796932899.538,20.699,WARN,reinit,sensor not initialised
+2026-12-10T14:01:40.562-06:00,1796932900.563,21.724,ERROR,init_failed,attempt 3: [Errno 110] Connection timed out
+2026-12-10T14:03:06.122-06:00,1796932986.122,36.745,WARN,reinit,sensor not initialised
+2026-12-10T14:03:06.152-06:00,1796932986.152,36.774,ERROR,init_failed,attempt 4: [Errno 110] Connection timed out
+2026-12-10T14:03:26.155-06:00,1796933006.156,56.778,WARN,reinit,sensor not initialised
+2026-12-10T14:03:27.166-06:00,1796933007.166,57.788,ERROR,init_failed,attempt 5: [Errno 110] Connection timed out
+2026-12-10T14:03:52.175-06:00,1796933032.176,82.798,WARN,reinit,sensor not initialised
+2026-12-10T14:03:53.214-06:00,1796933033.214,83.836,ERROR,init_failed,attempt 6: [Errno 110] Connection timed out
+2026-12-10T14:04:23.223-06:00,1796933063.224,113.846,WARN,reinit,sensor not initialised
+2026-12-10T14:04:24.254-06:00,1796933064.254,114.876,ERROR,init_failed,attempt 7: [Errno 110] Connection timed out
+2026-12-10T14:04:33.868-06:00,1796933073.869,124.491,INFO,stop,samples=0 errors=0 reinits=6 recoveries=0
+2026-12-10T14:04:33.982-06:00,1796933073.983,124.605,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T14:04:43.983-06:00,1796933083.983,134.605,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T14:04:53.983-06:00,1796933093.983,144.606,ERROR,usb_bridge,no Uno found in /dev/serial/by-id
+2026-12-10T14:05:03.983-06:00,1796933103.984,154.606,ERROR,usb_bridge,no Uno found in /dev/serial/by-id

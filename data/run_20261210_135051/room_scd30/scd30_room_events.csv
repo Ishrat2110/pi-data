@@ -28,3 +28,11 @@ timestamp_iso,unix_s,monotonic_s,level,event,detail
 2026-12-10T13:56:52.866-06:00,1796932612.867,275.744,ERROR,init_failed,attempt 10: [Errno 110] Connection timed out
 2026-12-10T13:57:42.874-06:00,1796932662.875,325.752,WARN,reinit,sensor not initialised
 2026-12-10T13:57:43.902-06:00,1796932663.903,326.780,ERROR,init_failed,attempt 11: [Errno 110] Connection timed out
+2026-12-10T13:58:38.910-06:00,1796932718.911,381.788,WARN,reinit,sensor not initialised
+2026-12-10T13:58:39.934-06:00,1796932719.935,382.812,ERROR,init_failed,attempt 12: [Errno 110] Connection timed out
+2026-12-10T13:59:39.943-06:00,1796932779.944,442.821,WARN,reinit,sensor not initialised
+2026-12-10T13:59:40.958-06:00,1796932780.959,443.836,ERROR,init_failed,attempt 13: [Errno 110] Connection timed out
+2026-12-10T14:00:40.968-06:00,1796932840.969,503.846,WARN,reinit,sensor not initialised
+2026-12-10T14:00:40.978-06:00,1796932840.979,503.856,ERROR,init_failed,attempt 14: [Errno 5] Input/output error
+2026-12-10T14:01:18.799-06:00,1796932878.799,541.677,INFO,stop,samples=8 errors=5 reinits=14 recoveries=0
+2026-12-10T14:01:27.353-06:00,1796932887.353,8.515,INFO,start,iface=i2c bus=2 interval_s=2 pid=698
