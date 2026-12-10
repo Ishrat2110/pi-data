@@ -1,6 +1,6 @@
 # amiraspi status
 
-Last check: **2026-12-10T02:23:05-06:00**
+Last check: **2026-12-10T02:33:05-06:00**
 
 This file is rewritten by the Pi on every sync (every 10 min). If the time above is more than about 20 minutes old, the Pi has stopped syncing.
 
@@ -10,8 +10,8 @@ This file is rewritten by the Pi on every sync (every 10 min). If the time above
 |---|---|---|
 | Logger service | active | gaslogger.service |
 | SCD30 (CO2, T, RH) | OK | last write 2s ago |
-| NGM-1 (CH4) | OK | last write 14s ago |
+| NGM-1 (CH4) | OK | last write 4s ago |
 | Current run | | run_20261209_112615 |
-| Previous successful push | | 2026-12-10T02:13:07-06:00 (9 min ago) |
+| Previous successful push | | 2026-12-10T02:23:07-06:00 (9 min ago) |
 | Previous push error | | none |
-| Disk free | | 102457 MB |
+| Disk free | | 102456 MB |
