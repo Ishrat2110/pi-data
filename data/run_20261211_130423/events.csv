@@ -6,3 +6,5 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-11T13:04:24.600-06:00,1797015864.600,8.453,INFO,scd30,first sample after start discarded (stale buffer)
 2026-12-11T13:06:09.944-06:00,1797015969.945,68.404,WARN,clock,wall clock stepped +45.394 s relative to monotonic
 2026-12-11T13:24:44.914-06:00,1797017084.915,1183.374,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-11T13:30:34.326-06:00,1797017434.326,1532.785,INFO,main,"signal SIGTERM received, stopping"
+2026-12-11T13:30:34.772-06:00,1797017434.772,1533.231,INFO,main,stop scd_ok=715 scd_err=1 scd_reinits=0 scd_bus_recoveries=0 ngm_ok=73 ngm_unparsed=0 ngm_reconnects=0 ntp_synced=yes
