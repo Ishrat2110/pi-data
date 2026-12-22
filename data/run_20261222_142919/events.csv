@@ -4,3 +4,4 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-22T14:29:19.598-06:00,1797971359.599,289.316,INFO,ngm1,port opened /dev/serial/by-id/usb-ATMEL_ASF_CDC_Virtual_Com-if00
 2026-12-22T14:29:19.641-06:00,1797971359.642,289.360,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
 2026-12-22T14:29:19.875-06:00,1797971359.875,289.593,INFO,scd30,first sample after start discarded (stale buffer)
+2026-12-22T14:57:03.080-06:00,1797973023.081,1952.798,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
