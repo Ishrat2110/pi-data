@@ -5,3 +5,4 @@ timestamp_iso,unix_s,monotonic_s,level,source,message
 2026-12-23T08:04:26.934-06:00,1798034666.934,96.685,INFO,scd30,init ok fw=3.66 interval=2s asc=OFF
 2026-12-23T08:04:27.594-06:00,1798034667.595,97.345,INFO,scd30,first sample after start discarded (stale buffer)
 2026-12-23T08:19:26.952-06:00,1798035566.953,996.704,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
+2026-12-23T08:45:43.185-06:00,1798037143.185,2572.936,WARN,scd30,"read error 1: OSError(121, 'Remote I/O error')"
